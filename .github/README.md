@@ -1,4 +1,4 @@
-# Workflow dependencies
+open# Workflow dependencies
 
 Action versions are pinned by `.github/workflows/actions.lock`, including the
 dependencies of our shared `$/` setup action. Keep readable version tags in
